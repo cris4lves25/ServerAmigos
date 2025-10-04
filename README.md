@@ -1,0 +1,2 @@
+# ServerAmigos
+Server dos Amigos
